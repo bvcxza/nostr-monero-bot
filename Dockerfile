@@ -1,4 +1,4 @@
-FROM nixos/nix
+FROM docker.io/nixos/nix
 
 RUN nix-channel --update
 RUN echo "extra-experimental-features = flakes nix-command" >> /etc/nix/nix.conf
