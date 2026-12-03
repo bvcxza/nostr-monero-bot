@@ -22,6 +22,10 @@ monero-wallet-cli --stagenet --trusted-daemon --daemon-host 45.63.8.26 --generat
 cat ~/.local/share/nostr-monero-bot/wallet.address.txt
 ```
 
+## Configure podman policy
+
+`echo '{"default":[{"type":"insecureAcceptAnything"}]}' > ~/.config/containers/policy.json`
+
 ## Build and run container image
 
 ```
